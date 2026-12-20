@@ -1,5 +1,6 @@
 # SuperMonkeyLEDs
 2024-2027 Akechi Haruka
+
 Licensed under the GPLv3
 
 SEGA 15093-06 board emulator for Arduino to use WS2812B (or anything else that FastLED supports).
