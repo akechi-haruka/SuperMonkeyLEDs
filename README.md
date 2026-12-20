@@ -13,8 +13,8 @@ SEGA 15093-06 board emulator for Arduino to use WS2812B (or anything else that F
 4. Write the code to your Arduino.
 5. Change the COM port to what the game expects (via Device Manager)
 6. Add following to your game launch script: `mode COM123 DTR=on RTS=on`
-  * Replace COM123 with the correct COM port that you assigned.
-8. Run the game, and LEDs should work.
+   * Replace COM123 with the correct COM port that you assigned.
+7. Run the game, and LEDs should work.
 
 # Game specific notes
 
