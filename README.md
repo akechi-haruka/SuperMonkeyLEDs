@@ -21,6 +21,8 @@ SEGA 15093-06 board emulator for Arduino to use WS2812B (or anything else that F
 Some games expect specific firmware versions, board numbers or other things. LEDs may also be mapped differently.
 You can use Sega835Cmd (https://github.com/akechi-haruka/SEGA835Lib) to set these parameters before the game starts.
 
+See the `--set-monkey-translation` argument to remap LEDs.
+
 ## APMv3
 
 * LED TOP: 16-21
